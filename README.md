@@ -56,9 +56,9 @@ http://localhost/college-internship-management/
 
 | Role | Email Address | Password |
 | :--- | :--- | :--- |
-| **Administrator** | `admin@college.com` | `Admin@123` |
-| **Faculty Coordinator** | `faculty@college.com` | `Faculty@123` |
-| **Student Candidate** | `student@college.com` | `Student@123` |
+| **Administrator** | `admin@college.com` | |
+| **Faculty Coordinator** | `faculty@college.com` | |
+| **Student Candidate** | `student@college.com` |  |
 
 *(Note: On the login page, you can also click the quick demo credential links to auto-fill the login fields!)*
 
